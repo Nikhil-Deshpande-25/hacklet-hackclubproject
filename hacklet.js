@@ -25,5 +25,6 @@ javascript:(function() {
 
   box.appendChild(closeButton);
   document.body.appendChild(box);
+  alert('The information box has been added to the page. You can close it by clicking the "Close" button.');
 })();
 
