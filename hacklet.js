@@ -29,7 +29,7 @@ javascript:(function() {
   var box = document.createElement('div');
   box.id = 'page-stats';
   box.dataset.original = originalColor;
-  box.style.cssText = 'position: fixed; top: 16px; right: 16px; background-color: white; color: black; padding: 15px 45px 15px 15px; border: 1px solid black; z-index: 9999; font-family: sans-serif; max-width: 300px; word-wrap: break-word;';
+  box.style.cssText = 'position: fixed; top: 16px; right: 16px; background-color: white; color: black; padding: 15px 45px 15px 15px; border: 1px solid black; z-index: 9999; font-family: sans-serif; font-size: 14px; max-width: 300px; word-wrap: break-word; max-height: 90vh; overflow-y: auto;';
   box.innerHTML = words + ' words<br>' + '~' + minutes + ' minutes to read<br>' + links + ' links<br>' + 'Top words: ' + (top || 'none') + '<br>' + title + '<br>' + url;
 
   var closeButton = document.createElement('button');
@@ -75,11 +75,26 @@ javascript:(function() {
     size += 10;
     document.body.style.fontSize = size + '%';
     bigger.textContent = 'Bigger text (' + size + '%)';
+    smaller.textContent = 'Smaller text (' + size + '%)';
   };
+  var smaller = document.createElement('button');
+  smaller.textContent = 'Smaller text';
+  smaller.style.cssText = 'display: block; margin-top: 8px; padding: 5px; cursor: pointer;';
+  smaller.onclick = function() {
+    if (size > 50) {
+      size = size -10;
+    }
+    document.body.style.fontSize = size + '%';
+    bigger.textContent = 'Bigger text (' + size + '%)';
+    smaller.textContent = 'Smaller text (' + size + '%)';
+  };
+  // This is a bookmarklet that gives you information about the webpage you are currently on. It counts the number of words, links, and estimates reading time. It also allows you to highlight links, change the theme, and adjust text size.
+  // This was created completly by a 13 year old for a prject on Hack Club. It is completely harmless and does not hack you in any way. It is just a fun project to learn about JavaScript and bookmarklets.
   box.appendChild(copy);
   box.appendChild(theme);
   box.appendChild(hl);
   box.appendChild(bigger);
+  box.appendChild(smaller);
   box.appendChild(closeButton);
   document.body.appendChild(box);
   alert('The information box has been added to the page. You can close it by clicking the "Close" button.');
