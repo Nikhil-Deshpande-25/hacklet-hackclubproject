@@ -2,7 +2,7 @@
 
 > A harmless bookmarklet that shows word count, reading time, link count and top words for any webpage, plus a few handy page tools.
 
-Built for [Hack-club](https://hackclub.com/), a Hack Club YSWS about bookmarklets. It was made by a 13-year-old as a fun way to learn JavaScript.
+Built for [Hack-club](https://hackclub.com/). It was made by a 13-year-old as a fun way to learn JavaScript.
 
 ## What It Does
 
