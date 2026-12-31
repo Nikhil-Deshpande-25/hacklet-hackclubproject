@@ -73,7 +73,7 @@ Edit the code, then paste it into a bookmark's URL field to test it.
 
 ## License
 
-MIT. See `LICENSE`.
+This project is licensed under the [MIT License](https://opensource.org/license/mit). See the `LICENSE` file for details.
 
 ## Author
 
