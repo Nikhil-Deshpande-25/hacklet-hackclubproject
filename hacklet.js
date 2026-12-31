@@ -115,8 +115,6 @@ javascript:(function () {
     bigger.textContent = 'Bigger text (' + size + '%)';
     smaller.textContent = 'Smaller text (' + size + '%)';
   }
-  // This is a bookmarklet that gives you information about the webpage you are currently on. It counts the number of words, links, and estimates reading time. It also allows you to highlight links, change the theme, and adjust text size.
-  // This was created completly by a 13 year old for a prject on Hack Club. It is completely harmless and does not hack you in any way. It is just a fun project to learn about JavaScript and bookmarklets.
   box.appendChild(copy);
   box.appendChild(theme);
   box.appendChild(hl);
